@@ -1,1 +1,4 @@
-<img src="avatar.png" width="250" alt="Profile Picture" />
+<div align="center">
+  <img src="avatar.png.PNG" width="250" alt="Profile Picture" />
+</div>
+
